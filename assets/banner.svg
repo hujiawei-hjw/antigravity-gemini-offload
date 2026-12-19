@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Antigravity Gemini Offload Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090E1E"/>
+      <stop offset="55%" stop-color="#111A34"/>
+      <stop offset="100%" stop-color="#0A1426"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="20%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="85%" cy="15%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="82%" cy="90%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#DBEAFE"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="card1Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="card2Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="card3Border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.4"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <marker id="arrowDown" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#60A5FA"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 1 L 9 5 L 1 9 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="0" y="0" width="1200" height="380" rx="22" fill="url(#bgGrad)"/>
+  <rect x="0" y="0" width="1200" height="380" rx="22" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="380" rx="22" fill="url(#glowBlue)"/>
+  <rect x="0" y="0" width="1200" height="380" rx="22" fill="url(#glowPurple)"/>
+  <rect x="0" y="0" width="1200" height="380" rx="22" fill="url(#glowGreen)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <!-- Left Content Area -->
+  <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif">
+    <!-- Top Pill -->
+    <rect x="56" y="44" width="376" height="30" rx="15" fill="#1E293B" fill-opacity="0.85" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="76" cy="59" r="4.5" fill="#34D399"/>
+    <text x="90" y="64" font-size="12.5" font-weight="600" fill="#93C5FD" letter-spacing="1.2">WINDOWS 11 · ANTIGRAVITY · OPEN SOURCE</text>
+
+    <!-- Main Title -->
+    <text x="56" y="132" font-size="48" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.5">Antigravity × Gemini</text>
+    <text x="56" y="184" font-size="38" font-weight="800" fill="url(#accentGrad)" letter-spacing="-0.3">Desktop Offload</text>
+
+    <!-- Tagline -->
+    <text x="56" y="234" font-size="20" font-weight="500" fill="#E2E8F0">把重复脏活自动甩给免费 Gemini 客户端，省额度还不掉质量</text>
+    <text x="56" y="264" font-size="14.5" fill="#94A3B8">Save Antigravity quota by offloading routine tasks to free Gemini Desktop with quality gates.</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(56, 294)">
+      <rect x="0" y="0" width="154" height="38" rx="19" fill="#0F172A" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+      <text x="77" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="#7DD3FC">省额度 60%+</text>
+
+      <rect x="170" y="0" width="176" height="38" rx="19" fill="#0F172A" fill-opacity="0.9" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1.2"/>
+      <text x="258" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="#C7D2FE">锁定 Neon 高质模型</text>
+
+      <rect x="362" y="0" width="196" height="38" rx="19" fill="#0F172A" fill-opacity="0.9" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2"/>
+      <text x="460" y="24" text-anchor="middle" font-size="14" font-weight="600" fill="#6EE7B7">4重质检 + 自动返工</text>
+    </g>
+  </g>
+
+  <!-- Right Architecture Preview Cards -->
+  <g font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif">
+    <!-- Card 1: Antigravity -->
+    <rect x="736" y="38" width="408" height="74" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="url(#card1Border)" stroke-width="1.5"/>
+    <rect x="754" y="55" width="40" height="40" rx="10" fill="#1E3A8A" fill-opacity="0.85"/>
+    <text x="774" y="81" text-anchor="middle" font-size="18" font-weight="700" fill="#93C5FD">AG</text>
+    <text x="810" y="71" font-size="17" font-weight="700" fill="#F8FAFC">Antigravity 主控大脑</text>
+    <text x="810" y="95" font-size="13" fill="#94A3B8">架构设计 · 智能分诊 · 最终抽检把关</text>
+
+    <!-- Arrow 1 -->
+    <line x1="940" y1="112" x2="940" y2="146" stroke="#60A5FA" stroke-width="2" marker-end="url(#arrowDown)"/>
+    <rect x="954" y="118" width="116" height="22" rx="11" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+    <text x="1012" y="133" text-anchor="middle" font-size="11.5" font-weight="600" fill="#BAE6FD">结构化工单派发</text>
+
+    <!-- Card 2: Gemini Desktop -->
+    <rect x="736" y="152" width="408" height="74" rx="14" fill="#0F172A" fill-opacity="0.88" stroke="url(#card2Border)" stroke-width="1.5"/>
+    <rect x="754" y="169" width="40" height="40" rx="10" fill="#0C4A6E" fill-opacity="0.9"/>
+    <text x="774" y="195" text-anchor="middle" font-size="18" font-weight="700" fill="#7DD3FC">G</text>
+    <text x="810" y="185" font-size="17" font-weight="700" fill="#F8FAFC">Gemini Desktop（免费执行）</text>
+    <text x="810" y="209" font-size="13" fill="#94A3B8">Neon 档位 · 任务模式直接读写本地目录</text>
+
+    <!-- Arrow 2 -->
+    <line x1="940" y1="226" x2="940" y2="260" stroke="#34D399" stroke-width="2" marker-end="url(#arrowGreen)"/>
+    <rect x="954" y="232" width="128" height="22" rx="11" fill="#064E3B" fill-opacity="0.7" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="1018" y="247" text-anchor="middle" font-size="11.5" font-weight="600" fill="#A7F3D0">零额度本地硬校验</text>
+
+    <!-- Card 3: Quality Gate -->
+    <rect x="736" y="266" width="408" height="76" rx="14" fill="#064E3B" fill-opacity="0.32" stroke="url(#card3Border)" stroke-width="1.5"/>
+    <rect x="754" y="284" width="40" height="40" rx="10" fill="#065F46"/>
+    <text x="774" y="311" text-anchor="middle" font-size="20" font-weight="700" fill="#6EE7B7">✓</text>
+    <text x="810" y="300" font-size="17" font-weight="700" fill="#ECFDF5">4 重质量门禁 + 自动返工</text>
+    <text x="810" y="324" font-size="13" fill="#A7F3D0">白名单防越界 · 占位符拦截 · 语法与单测</text>
+  </g>
+</svg>
