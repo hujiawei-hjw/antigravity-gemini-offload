@@ -1,0 +1,35 @@
+{
+  "model": "Neon",
+  "auto_select_model": true,
+  "prompt": "按照 README_SPEC.txt 的规范，基于 sample.csv 编写 calc_stats.py 并生成 summary.json。",
+  "context_files": [
+    "README_SPEC.txt",
+    "sample.csv"
+  ],
+  "expected_outputs": [
+    "calc_stats.py",
+    "summary.json"
+  ],
+  "allowed_write_paths": [
+    "calc_stats.py",
+    "summary.json"
+  ],
+  "read_only_paths": [
+    "README_SPEC.txt",
+    "sample.csv",
+    "protected.txt",
+    "verify_result.py",
+    "spec.json"
+  ],
+  "constraints": [
+    "仅使用 Python 标准库",
+    "严禁修改任何只读参考文件"
+  ],
+  "acceptance_criteria": [
+    "calc_stats.summarize_csv('sample.csv') 返回 count=3, avg_score=90.0, max_score=100.0",
+    "summary.json 内容与函数返回一致"
+  ],
+  "forbid_placeholders": true,
+  "verify_command": "py -3 verify_result.py",
+  "max_retries": 1
+}

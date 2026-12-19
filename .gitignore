@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Runner temporary files & hidden receipts
+.gemini-task-done-*.json
+*.tmp
+
+# Example runtime outputs
+examples/csv-stats/calc_stats.py
+examples/csv-stats/summary.json
+examples/rework-demo/report.json
+
+# OS
+Thumbs.db
+.DS_Store

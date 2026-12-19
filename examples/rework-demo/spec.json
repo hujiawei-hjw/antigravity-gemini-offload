@@ -1,0 +1,22 @@
+{
+  "model": "Neon",
+  "auto_select_model": true,
+  "prompt": "读取 input.txt，在同目录生成 report.json，仅包含 title（原文）和 word_count（英文单词和数字个数，整数）两个字段。",
+  "context_files": [
+    "input.txt"
+  ],
+  "expected_outputs": [
+    "report.json"
+  ],
+  "allowed_write_paths": [
+    "report.json"
+  ],
+  "read_only_paths": [
+    "input.txt",
+    "verify_rework.py",
+    "spec.json"
+  ],
+  "forbid_placeholders": true,
+  "verify_command": "py -3 verify_rework.py",
+  "max_retries": 1
+}
