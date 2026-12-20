@@ -72,7 +72,11 @@ if (Test-Path -LiteralPath $dstSkillDir) {
 }
 Copy-Item -LiteralPath $srcSkillDir -Destination $dstSkillDir -Recurse -Force
 
-# 3. 校验安装后的主脚本存在且带 UTF-8 BOM
+# 3. 校验安装后的规则具备 trigger: always_on 且主脚本带 UTF-8 BOM
+$ruleText = [System.IO.File]::ReadAllText($dstRule, [System.Text.Encoding]::UTF8)
+if ($ruleText -notmatch '(?m)^trigger:\s*always_on\s*$') {
+    throw "安装校验失败：全局规则缺少 trigger: always_on 头部，Antigravity 将不会自动加载该规则：$dstRule"
+}
 if (-not (Test-Path -LiteralPath $dstScript -PathType Leaf)) {
     throw "安装校验失败，未找到主脚本：$dstScript"
 }

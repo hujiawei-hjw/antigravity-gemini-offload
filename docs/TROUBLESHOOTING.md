@@ -42,3 +42,9 @@
 ## 7. 客户端模型被切到了轻量档位 `4 Hydrogen`
 - 日常 `Json` 模式默认锁定高质档位 **`Neon`**（兼容 `Neon` / `Neon 高`）并开启自动切换。
 - 如确需放开模型限制，可在命令行显式传 `-Model "*"`（或在 `spec.json` 中设置 `"model": "*"`）。
+
+## 8. 安装后 Antigravity 新对话没有自动触发分流
+- **必须新开对话**：安装或更新全局规则后，已打开的旧对话不会重新加载新规则，请务必开启一个**全新对话**。
+- **核对规则头部**：检查 `%USERPROFILE%\.gemini\config\rules\gemini-desktop-offload.md` 文件最开头是否包含 `trigger: always_on` 的 YAML frontmatter（缺少该头部时 Antigravity 不会将其作为常驻全局规则注入）。
+- **检查客户端状态**：确认本机官方中文版 Gemini 桌面客户端已打开并已登录；可运行 `-Action check` 快速确认。
+
